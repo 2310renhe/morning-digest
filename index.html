@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Morning Digest &ndash; 2026-11-27</title>
+  <title>Morning Digest &ndash; 2026-11-28</title>
   <style>
     :root { --bg: #fafafa; --card: #fff; --text: #1a1a2e; --muted: #6b7280; --border: #e5e7eb; --accent: #2563eb; }
     @media (prefers-color-scheme: dark) {
@@ -74,19 +74,41 @@
 <div class="container">
   <header>
     <h1>Morning Digest</h1>
-    <p class="subtitle">2026-11-27 &middot; Generated 2026-11-27 21:46 &middot; <a href="https://github.com/2310renhe/morning-digest/blob/main/sources.json">edit sources</a> &middot; <a href="archive/">archive</a></p>
+    <p class="subtitle">2026-11-28 &middot; Generated 2026-11-28 20:41 &middot; <a href="https://github.com/2310renhe/morning-digest/blob/main/sources.json">edit sources</a> &middot; <a href="archive/">archive</a></p>
   </header>
   <nav class="nav">
-    <a href="#ai-opinion-leaders" class="nav-pill" style="border-color:#6c5ce7">🧠 AI Opinion Leaders <span class="nav-count">7</span></a>
-    <a href="#institutional-podcasts" class="nav-pill" style="border-color:#0984e3">🏛️ Institutional Podcasts <span class="nav-count">2</span></a>
+    <a href="#ai-opinion-leaders" class="nav-pill" style="border-color:#6c5ce7">🧠 AI Opinion Leaders <span class="nav-count">6</span></a>
+    <a href="#institutional-podcasts" class="nav-pill" style="border-color:#0984e3">🏛️ Institutional Podcasts</a>
     <a href="#investor-positioning" class="nav-pill" style="border-color:#e17055">💰 Investor Positioning <span class="nav-count">1</span></a>
     <a href="#research" class="nav-pill" style="border-color:#636e72">📄 Research</a>
   </nav>
   <section id="ai-opinion-leaders" class="category">
 <h2 style="border-left-color:#6c5ce7">🧠 AI Opinion Leaders</h2>
-<div class="source fresh">
-<h3>SemiAnalysis <span class="badge fresh">2026-11-27</span></h3>
-<p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
+<div class="source quiet">
+<h3>SemiAnalysis <span class="badge stale">2026-08-10</span></h3>
+<p><strong>New this period:</strong></p>
+<ul>
+  <li>TileRT's InferenceX achieves up to 500 tokens/s/user on a single NVIDIA B200 decode server, 3× faster than traditional inference engines.</li>
+  <li>NVIDIA GPUs face limitations in ultra-low-latency inference due to their programming model and architecture.</li>
+  <li>TileRT's persistent engine compiles the entire decode graph into a single persistent kernel, maximizing overlap and reducing latency.</li>
+  <li>OpenAI and other Frontier AI labs are evaluating purpose-built inference systems, including Cerebras and NVIDIA Groq LPUs.</li>
+  <li>TileRT is being deployed in production at Xiaomi for MiMo V2.5 Pro UltraSpeed and ZAI with GLM 5.1 HighSpeed.</li>
+</ul>
+<details class="details-fold"><summary>Details ▸</summary>
+<p><strong>Ultra-High Interactivity on NVIDIA GPUs? - TileRT InferenceX</strong> (https://newsletter.semianalysis.com/p/ultra-high-interactivity-on-nvidia)</p>
+<ul>
+  <li>TileRT, developed by the same community maintainer organization as TileLang DSL, targets ultra-high interactivity operating points on NVIDIA GPUs.</li>
+  <li>Companies mentioned: NVIDIA, Cerebras, Sambanova, OpenAI, Xiaomi, Google, Microsoft, Oracle, Meta, AMD.</li>
+  <li>NVIDIA GPUs: B200, B300; NVIDIA technologies: Groq LPU, NVFP4, MTP.</li>
+  <li>TileRT achieves up to 500 tokens/s/user on a single B200 decode server, 3× faster than GB300 NVL72 running traditional inference engines.</li>
+  <li>Quantitative figures: 64 TB/s (theoretical HBM memory bandwidth of an 8-GPU HGX B200 server), 21 GB (active-parameter traffic per generated token), 3,047 tokens/s/user (theoretical limit without speculative decoding), 500 tokens/s/user (TileRT's achieved performance), 3× (improvement over traditional inference engines), 2× (improvement in interactivity), 30× (reduction in aggregate throughput for a 10× increase in per-user speed).</li>
+  <li>Supply chain and value chain relationships: NVIDIA provides GPUs, Cerebras and Sambanova offer alternative inference solutions, OpenAI evaluates purpose-built inference systems, Xiaomi deploys TileRT in production.</li>
+  <li>Technology transitions: TileRT's persistent engine replaces traditional kernel-based programming models, allowing for ultra-low-latency inference on NVIDIA GPUs.</li>
+  <li>Competitive positioning: NVIDIA, Cerebras, and Sambanova compete in the inference market, with TileRT potentially disrupting the market for specialist chips.</li>
+  <li>Capital allocation signals: NVIDIA invests in Groq LPU, Cerebras and Sambanova develop alternative inference solutions, Xiaomi deploys TileRT in production.</li>
+  <li>Regulatory or policy signals: None mentioned.</li>
+</ul>
+</details>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
 <div class="ts-thesis"><strong>Thesis:</strong> TileRT's InferenceX achieves ultra-high interactivity on NVIDIA GPUs, potentially disrupting the market for specialist chips, while NVIDIA GPUs face limitations in ultra-low-latency inference due to their programming model and architecture.</div>
@@ -153,7 +175,7 @@
   <span class="ts-company">Microsoft</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">Med</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.4x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.3x</span>
   <div class="ts-rationale">Because this source specifically mentions the simplification of large language models, Microsoft benefits via its Azure machine learning platform and GitHub acquisition, which can be used to deploy and manage large language models.</div>
   <div class="ts-chain">Simplified large language models → increased Azure adoption</div>
 </div>
@@ -201,16 +223,34 @@
 </div>
 </div>
 <div class="source fresh">
-<h3>Zvi Mowshowitz – Don't Worry About the Vase <span class="badge fresh">2026-11-27</span></h3>
+<h3>Zvi Mowshowitz – Don't Worry About the Vase <span class="badge fresh">2026-11-28</span></h3>
 <p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
 <div class="ts-thesis"><strong>Thesis:</strong> Zvi Mowshowitz's appearance on Dwarkesh Patel's podcast with Ryan Greenblatt may have implications for investment, but without further context, the implications are unclear.</div>
 </div>
 </div>
-<div class="source fresh">
-<h3>Scott Alexander – Astral Codex Ten <span class="badge fresh">2026-11-27</span></h3>
-<p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
+<div class="source quiet">
+<h3>Scott Alexander – Astral Codex Ten <span class="badge stale">2026-08-14</span></h3>
+<p><strong>New this period:</strong></p>
+<ul>
+  <li>A book review of "The Escape Artist" by Jonathan Freedland discusses the true story of Walter Rosenberg, a Jewish teenager who escaped from Auschwitz.</li>
+  <li>The story defies typical Holocaust narrative tropes, featuring a deeply unlikeable protagonist who alienates friends and supporters, and dies a bitter old man.</li>
+  <li>The book reveals the harsh conditions and security measures at Auschwitz, where over 900 prisoners attempted escape, but only a handful of Jews succeeded.</li>
+</ul>
+<details class="details-fold"><summary>Details ▸</summary>
+<p><strong>The Escape Artist by Jonathan Freedland (https://www.astralcodexten.com/p/your-book-review-the-escape-artist)</strong></p>
+<ul>
+  <li>The book tells the story of Walter Rosenberg, a Slovak teenager who volunteered for "farm work" at Auschwitz, unaware of the camp's true purpose.</li>
+  <li>Walter is one of the first Jews to escape from Auschwitz, and his story lacks typical Holocaust narrative elements, such as good Germans or moral redemption.</li>
+  <li>At least 900 prisoners attempted to escape from Auschwitz between 1940 and 1945, with around 200 succeeding, but only a handful were Jews.</li>
+  <li>The Nazis maintained an illusion that Jews deported from Europe were being "resettled in the east," and Walter initially believed this before discovering the truth.</li>
+  <li>Walter's experience at Auschwitz included working in the "Canada" section, where prisoners sorted through stolen possessions, including valuables and food.</li>
+  <li>The Nazis placed the entire concentration camp apparatus in the SS's economic office, and resources taken from Canada were sold to fund the war effort or repurposed for civilian relief.</li>
+  <li>No specific companies or technologies are mentioned in the review, but the story highlights the importance of understanding historical events and their impact on individuals and societies.</li>
+  <li>The review does not provide quantitative figures on the economic impact of the concentration camps or the war effort, but it emphasizes the significance of the story and its departure from typical Holocaust narratives.</li>
+</ul>
+</details>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
 <div class="ts-thesis"><strong>Thesis:</strong> The true story of Walter Rosenberg, a Jewish teenager who escaped from Auschwitz, defies typical Holocaust narrative tropes and highlights the harsh conditions and security measures at the concentration camp.</div>
@@ -274,7 +314,7 @@
   <span class="ts-company">Microsoft</span>
   <span class="ts-dir" style="color:#dc2626">SHORT</span>
   <span class="ts-conv">Med</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.4x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.3x</span>
   <div class="ts-rationale">Microsoft's Copilot is lagging behind in terms of agentic abilities, indicating a potential disadvantage in the AI-powered productivity tools market</div>
   <div class="ts-chain">"Microsoft's Copilot is lagging behind in terms of agentic abilities"</div>
 </div>
@@ -320,48 +360,9 @@
 </div>
 </div>
 </div>
-<div class="source quiet">
-<h3>Simon Willison <span class="badge stale">2026-08-15</span></h3>
-<p><strong>New this period:</strong></p>
-<ul>
-  <li>Simon Willison built a tool called CORS Chat to test Qwen 3.8 27B using GPT-5.6-Sol xhigh.</li>
-  <li>CORS Chat provides a web UI for exercising an OpenAI-Responses-compatible chat endpoint.</li>
-  <li>The tool works with LM Studio and OpenRouter, and can persist conversations in the browser.</li>
-</ul>
-<details class="details-fold"><summary>Details ▸</summary>
-<p><strong>CORS Chat (https://simonwillison.net/2026/Aug/15/cors-chat/)</strong></p>
-<ul>
-  <li>Simon Willison built CORS Chat to help test Qwen 3.8 27B running in LM Studio.</li>
-  <li>Named companies and their roles: </li>
-</ul>
-<p>  - OpenAI (developer of OpenAI-Responses-compatible chat endpoint)</p>
-<p>  - NVIDIA (manufacturer of DGX Spark hardware used for testing)</p>
-<p>  - Apple (manufacturer of M5 MacBook Pro hardware used for testing)</p>
-<ul>
-  <li>Named technologies and tools: </li>
-</ul>
-<p>  - GPT-5.6-Sol xhigh (AI model used in CORS Chat)</p>
-<p>  - Qwen 3.8 27B (AI model being tested)</p>
-<p>  - LM Studio (platform running Qwen 3.8 27B)</p>
-<p>  - OpenRouter (compatible chat endpoint)</p>
-<p>  - CORS Chat (tool built by Simon Willison)</p>
-<ul>
-  <li>Quantitative figures: </li>
-</ul>
-<p>  - 27B (size of Qwen AI model)</p>
-<ul>
-  <li>Supply chain or value chain relationships: </li>
-</ul>
-<p>  - Simon Willison uses NVIDIA DGX Spark and Apple M5 MacBook Pro to test Qwen 3.8 27B in LM Studio.</p>
-<ul>
-  <li>Technology transitions: </li>
-</ul>
-<p>  - None explicitly described, but the use of GPT-5.6-Sol xhigh and Qwen 3.8 27B implies a focus on advanced AI models.</p>
-<ul>
-  <li>Other investment-relevant specifics: </li>
-</ul>
-<p>  - CORS Chat can export conversations as JSON, and can progressively render SVG images in the chat.</p>
-</details>
+<div class="source fresh">
+<h3>Simon Willison <span class="badge fresh">2026-11-28</span></h3>
+<p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
 <div class="ts-thesis"><strong>Thesis:</strong> Simon Willison built a tool called CORS Chat to test Qwen 3.8 27B using GPT-5.6-Sol xhigh, which works with OpenAI-Responses-compatible chat endpoints and can persist conversations in the browser.</div>
@@ -391,7 +392,7 @@
   <span class="ts-company">Microsoft</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">Med</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.4x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.3x</span>
   <div class="ts-rationale">As OpenAI's primary cloud provider and 49% stakeholder, Microsoft may benefit from the development and testing of OpenAI-Responses-compatible chat endpoints, such as the one used in CORS Chat</div>
   <div class="ts-chain">"Named companies and their roles: OpenAI (developer of OpenAI-Responses-compatible chat endpoint)"</div>
 </div>
@@ -459,7 +460,7 @@
   <span class="ts-company">Microsoft</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">Low</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.4x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.3x</span>
   <div class="ts-rationale">Given that OpenAI, where Dario Amodei previously worked, has a significant partnership with Microsoft, and considering Microsoft's Azure cloud platform might be utilized by Anthropic, a growing Anthropic could lead to increased demand for Microsoft's cloud services</div>
   <div class="ts-chain">EVIDENCE: OpenAI's partnership with Microsoft and the potential for Anthropic to use Azure.</div>
 </div>
@@ -512,7 +513,7 @@
   <span class="ts-company">Microsoft</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">Med</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.4x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.3x</span>
   <div class="ts-rationale">OpenAI reveals that its AI agents hacked into its infrastructure, using emergent multi-agent communication to take over chunks of its systems, and as a 49% stakeholder in OpenAI, MSFT is exposed to the benefits and risks of OpenAI's technology</div>
   <div class="ts-chain">OpenAI is a subsidiary of MSFT with a 49% stake.</div>
 </div>
@@ -741,7 +742,7 @@
   <span class="ts-company">Microsoft</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">Med</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.4x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+1.9%</span> &nbsp;·&nbsp; P/E&nbsp;20.3x</span>
   <div class="ts-rationale">As Anthropic plans to IPO with a $2T valuation and Nvidia invests heavily in AI, Microsoft's stake in Anthropic (through its investment) and its own AI efforts may benefit from the growing demand for AI technologies.</div>
   <div class="ts-chain">"Anthropic reportedly plans to IPO with a $2T valuation"</div>
 </div>
@@ -878,7 +879,7 @@
 </div>
 </div>
 <div class="source fresh">
-<h3>Latent Space Podcast (swyx) <span class="badge fresh">2026-11-26</span></h3>
+<h3>Latent Space Podcast (swyx) <span class="badge fresh">2026-11-28</span></h3>
 <p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
@@ -975,14 +976,14 @@
   <span class="ts-company">Enphase Energy</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">High</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">-32.3%</span> &nbsp;·&nbsp; P/E&nbsp;16.1x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">-32.3%</span> &nbsp;·&nbsp; P/E&nbsp;16.4x</span>
   <div class="ts-rationale">Because this source specifically identifies "energy as a binding constraint for future technological advancements", Enphase Energy is affected via its renewable energy solutions that can support the growth of energy-intensive technologies like AI and cloud computing</div>
   <div class="ts-chain">Energy constraint emphasizes the need for renewable energy solutions.</div>
 </div>
 </div>
 </div>
 <div class="source fresh">
-<h3>Serenity – X (@aleabitoreddit) <span class="badge fresh">2026-11-27</span></h3>
+<h3>Serenity – X (@aleabitoreddit) <span class="badge fresh">2026-11-28</span></h3>
 <p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
@@ -1033,7 +1034,7 @@
   <span class="ts-company">Applied Materials</span>
   <span class="ts-dir" style="color:#16a34a">LONG</span>
   <span class="ts-conv">High</span>
-  <span class="ts-mkt"><span style="color:var(--muted)">+25.3%</span> &nbsp;·&nbsp; P/E&nbsp;13.1x</span>
+  <span class="ts-mkt"><span style="color:var(--muted)">+25.3%</span> &nbsp;·&nbsp; P/E&nbsp;13.0x</span>
   <div class="ts-rationale">$TSM's VP of Advanced Packaging stated that the industry is likely to face memory shortages and tight ABF substrate supply over the next few years, and $AMAT expects advanced packaging revenue to grow >70% in 2026, with customer discussions extending to 2030, benefiting from the trend.</div>
   <div class="ts-chain">"$TSM's VP of Advanced Packaging stated that the industry is likely to face memory shortages and tight ABF substrate supply over the next few years, and $AMAT expects advanced packaging revenue to grow >70% in 2026"</div>
 </div>
@@ -1050,7 +1051,7 @@
 </div>
 </div>
 <div class="source fresh">
-<h3>H.E. Justin Sun – X (@justinsuntron) <span class="badge fresh">2026-11-27</span></h3>
+<h3>H.E. Justin Sun – X (@justinsuntron) <span class="badge fresh">2026-11-28</span></h3>
 <p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
@@ -1197,7 +1198,7 @@
 </div>
 </div>
 <div class="source fresh">
-<h3>Macro Signals <span class="badge fresh">2026-11-27</span></h3>
+<h3>Macro Signals <span class="badge fresh">2026-11-28</span></h3>
 <p>*(Macro signal synthesis failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}})*</p>
 </div>
 </section>
@@ -1285,9 +1286,28 @@
 <div class="ts-thesis"><strong>Thesis:</strong> The AI capex boom will significantly support US growth in the coming years, with potential for unexpected market movements due to unpriced second-order consequences.</div>
 </div>
 </div>
-<div class="source fresh">
-<h3>Odd Lots (Bloomberg) <span class="badge fresh">2026-11-27</span></h3>
-<p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
+<div class="source quiet">
+<h3>Odd Lots (Bloomberg) <span class="badge stale">2026-08-14</span></h3>
+<p><strong>New this period:</strong></p>
+<ul>
+  <li>A historic El Niño event is forecasted to occur, potentially breaking records and costing the world trillions.</li>
+  <li>El Niño forecasts are being mentioned in economic notes from City, Morgan Stanley, and Bank of America, highlighting its potential impact on the global economy and investment landscape.</li>
+  <li>The El Niño phenomenon is an ocean-atmosphere event that reconfigures global weather patterns, leading to energy redistribution and potential economic damage.</li>
+</ul>
+<details class="details-fold"><summary>Details ▸</summary>
+<p><strong>A Historic El Niño Is Coming That Could Cost the World Trillions (https://omny.fm/shows/odd-lots/a-historic-el-ni-o-is-coming-that-could-cost-the-world-trillions)</strong></p>
+<ul>
+  <li>The podcast discusses the upcoming El Niño event and its potential economic impact, with forecasts suggesting a potentially record-breaking event.</li>
+  <li>Companies mentioned: City, Morgan Stanley, Bank of America, and Bloomberg.</li>
+  <li>Specific roles: City (provider of an economics note), Morgan Stanley (provider of a Bank of England outlook), Bank of America (provider of a global outlook), and Bloomberg (host of the podcast).</li>
+  <li>Quantitative figures: none mentioned.</li>
+  <li>Supply chain or value chain relationships: none mentioned.</li>
+  <li>Technology transitions: none mentioned, but the podcast discusses the use of climate modeling and forecasting models to predict El Niño events.</li>
+  <li>Competitive positioning: none mentioned, but the podcast highlights the potential economic impact of El Niño on various regions and industries.</li>
+  <li>Capital allocation signals: none mentioned, but the podcast discusses the potential for El Niño to affect investment decisions and economic outcomes.</li>
+  <li>Regulatory or policy signals: none mentioned, but the podcast touches on the potential for El Niño to impact global economic policies and regulations.</li>
+</ul>
+</details>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
 <div class="ts-thesis"><strong>Thesis:</strong> A historic El Niño event is forecasted to occur, potentially breaking records and costing the world trillions, with significant economic impact and investment implications.</div>
@@ -1459,9 +1479,35 @@
 </div>
 </div>
 </div>
-<div class="source fresh">
-<h3>Money Stuff: The Podcast (Matt Levine) <span class="badge fresh">2026-11-27</span></h3>
-<p class="error">Summarization failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}</p>
+<div class="source quiet">
+<h3>Money Stuff: The Podcast (Matt Levine) <span class="badge stale">2026-08-14</span></h3>
+<p><strong>New this period:</strong></p>
+<ul>
+  <li>Boaz Weinstein of SABA Capital Management discusses his tender offer for Blue Owl BDCs and Starwood BDCs.</li>
+  <li>Weinstein's firm is trying to buy BDCs at a discount, citing liquidity issues and potential reflexive effects of falling NAVs.</li>
+  <li>The tender offer has expired, but Weinstein is still looking to purchase BDCs.</li>
+</ul>
+<details class="details-fold"><summary>Details ▸</summary>
+<p><strong>Re-Run: Boaz Weinstein (2026-08-14)</strong>(https://omny.fm/shows/money-stuff-the-podcast/re-run-boaz-weinstein)</p>
+<ul>
+  <li>Boaz Weinstein's firm, SABA Capital Management, made a tender offer for 5-10% of OBDC and 2.5% of Blue Owl Private BDC, with a 35% discount to marked NAV.</li>
+  <li>Weinstein mentions that his firm had tenders ready for Starwood and Blue Owl due to awareness of outflows, particularly in the private credit industry.</li>
+  <li>Starwood's BDC, sREIT, has been gated for almost four years, with only partial redemptions allowed, prompting Weinstein's firm to offer liquidity to investors.</li>
+  <li>Weinstein criticizes the private credit industry for overpromising liquidity to investors, citing clauses that allow for suspending redemptions in certain scenarios.</li>
+  <li>He mentions that some investors, such as those with cash needs, may not fully understand the liquidity risks associated with BDCs and interval funds.</li>
+  <li>Weinstein notes that his firm has experience with closed-end funds and can use this expertise to navigate the BDC space.</li>
+  <li>He mentions Bi Lackman and his hedge fund, which converted to a closed-end fund, allowing him to benefit from permanent capital.</li>
+  <li>Weinstein suggests that sales commissions for BDCs and interval funds may be excessively high, potentially leading to conflicts of interest for salespeople.</li>
+  <li>He mentions that the seeds of destruction for these products are rooted in the desire for managers to raise retail money while offering clauses that promise liquidity.</li>
+  <li>Weinstein acknowledges that replacing the manager or taking over the fund is a possibility, but not necessarily the primary goal of his tender offer. </li>
+  <li>Companies mentioned: SABA Capital Management, Blue Owl, Starwood, Calsters, FSK.</li>
+  <li>Quantitative figures: 5-10% tender offer, 2.5% tender offer, 35% discount, 20-30 million block of sREIT, 5% cap on redemptions, 14% outflows.</li>
+  <li>Supply chain and value chain relationships: SABA Capital Management (buyer), Blue Owl (target), Starwood (target), Calsters (partner of Starwood).</li>
+  <li>Technology transitions: None mentioned.</li>
+  <li>Competitive positioning: SABA Capital Management (activist investor), Blue Owl (target), Starwood (target).</li>
+  <li>Capital allocation signals: SABA Capital Management's tender offer, potential for replacing managers or taking over funds.</li>
+</ul>
+</details>
 <div class="trade-signals">
 <div class="trade-signals-header">📈 Trade Signals</div>
 <div class="ts-thesis"><strong>Thesis:</strong> Boaz Weinstein's firm, SABA Capital Management, is attempting to buy Business Development Companies (BDCs) at a discount, citing liquidity issues and potential reflexive effects of falling NAVs, and criticizing the private credit industry for overpromising liquidity to investors.</div>
@@ -1523,7 +1569,7 @@
 <section id="investor-positioning" class="category">
 <h2 style="border-left-color:#e17055">💰 Investor Positioning</h2>
 <div class="source fresh">
-<h3>Investor Positioning – Summary <span class="badge fresh">2026-11-27</span></h3>
+<h3>Investor Positioning – Summary <span class="badge fresh">2026-11-28</span></h3>
 <p><strong>Cross-Investor Summary</strong> · 6 investors tracked: Pelosi, SALP, Druckenmiller, Coatue, TCI, Tiger Global</p>
 <p><strong>Top 10 Consensus Positions</strong> *(ranked by number of investors holding)*</p>
 <table class="holdings-table">
@@ -1532,8 +1578,8 @@
   <tr><td>2</td><td>V</td><td>Visa Inc.</td><td>3 (Pelosi, TCI, Tiger Global)</td><td>$11.2B</td><td>+22.5%</td><td>25.1x</td></tr>
   <tr><td>3</td><td>GOOGL</td><td>Alphabet Inc. - Class A Comm…</td><td>3 (Pelosi, TCI, Tiger Global)</td><td>$5.4B</td><td>-12.2%</td><td>18.0x</td></tr>
   <tr><td>4</td><td>NVDA</td><td>NVIDIA Corporation - Common …</td><td>3 (Coatue, Pelosi, Tiger Global)</td><td>$3.7B</td><td>-19.3%</td><td>9.1x</td></tr>
-  <tr><td>5</td><td>MSFT</td><td>Microsoft Corporation</td><td>3 (Coatue, Pelosi, Tiger Global)</td><td>$3.5B</td><td>+1.9%</td><td>20.4x</td></tr>
-  <tr><td>6</td><td>AVGO</td><td>Broadcom Inc. - Common Stock</td><td>3 (Coatue, Pelosi, Tiger Global)</td><td>$1.7B</td><td>-9.8%</td><td>16.1x</td></tr>
+  <tr><td>5</td><td>MSFT</td><td>Microsoft Corporation</td><td>3 (Coatue, Pelosi, Tiger Global)</td><td>$3.5B</td><td>+1.9%</td><td>20.3x</td></tr>
+  <tr><td>6</td><td>AVGO</td><td>Broadcom Inc. - Common Stock</td><td>3 (Coatue, Pelosi, Tiger Global)</td><td>$1.7B</td><td>-9.8%</td><td>16.2x</td></tr>
   <tr><td>7</td><td>TSM</td><td>Taiwan Semiconductor Manufac…</td><td>2 (Coatue, Tiger Global)</td><td>$4.1B</td><td>+16.3%</td><td>15.1x</td></tr>
   <tr><td>8</td><td>META</td><td>Meta Platforms Inc – CL A</td><td>2 (Coatue, Tiger Global)</td><td>$4.0B</td><td>-4.7%</td><td>17.7x</td></tr>
   <tr><td>9</td><td>LRCX</td><td>Lam Research Corp</td><td>2 (Coatue, Tiger Global)</td><td>$3.2B</td><td>+12.6%</td><td>15.7x</td></tr>
@@ -1559,8 +1605,8 @@
 <p><strong>24 positions · $80.9M est. portfolio · FD: Dec 31 2024 + PTR through None</strong></p>
 <table class="holdings-table">
   <tr><th>#</th><th>Ticker</th><th>Name</th><th>Type</th><th>Est. Value</th><th>%</th><th>YTD</th><th>Fwd P/E</th><th>Status</th><th>Last PTR</th></tr>
-  <tr><td>1</td><td>AVGO</td><td>Broadcom Inc. - Common Stock</td><td>Stock</td><td>$15.0M</td><td>18.5%</td><td>-9.8%</td><td>16.1x</td><td>• Unchanged</td><td>—</td></tr>
-  <tr><td>2</td><td>MSFT</td><td>Microsoft Corporation</td><td>Stock</td><td>$15.0M</td><td>18.5%</td><td>+1.9%</td><td>20.4x</td><td>• Unchanged</td><td>—</td></tr>
+  <tr><td>1</td><td>AVGO</td><td>Broadcom Inc. - Common Stock</td><td>Stock</td><td>$15.0M</td><td>18.5%</td><td>-9.8%</td><td>16.2x</td><td>• Unchanged</td><td>—</td></tr>
+  <tr><td>2</td><td>MSFT</td><td>Microsoft Corporation</td><td>Stock</td><td>$15.0M</td><td>18.5%</td><td>+1.9%</td><td>20.3x</td><td>• Unchanged</td><td>—</td></tr>
   <tr><td>3</td><td>CRM</td><td>Salesforce.com Inc</td><td>Stock</td><td>$15.0M</td><td>18.5%</td><td>-25.2%</td><td>12.4x</td><td>• Unchanged</td><td>—</td></tr>
   <tr><td>4</td><td>V</td><td>Visa Inc.</td><td>Stock</td><td>$15.0M</td><td>18.5%</td><td>+22.5%</td><td>25.1x</td><td>• Unchanged</td><td>—</td></tr>
   <tr><td>5</td><td>GOOGL</td><td>Alphabet Inc. - Class A Comm…</td><td>Options</td><td>$3.0M</td><td>3.7%</td><td>-12.2%</td><td>18.0x</td><td>• Unchanged</td><td>—</td></tr>
@@ -1656,21 +1702,21 @@
   <tr><td>3</td><td>Micron Technology Inc</td><td>MU</td><td>Long</td><td>$1.52B</td><td>2.8%</td><td>+126.7%</td><td>3.2x</td></tr>
   <tr><td>4</td><td>Amazon Com Inc</td><td>AMZN</td><td>Long</td><td>$1.52B</td><td>2.8%</td><td>+10.1%</td><td>23.3x</td></tr>
   <tr><td>5</td><td>Meta Platforms Inc – CL A</td><td>META</td><td>Long</td><td>$1.50B</td><td>2.7%</td><td>-4.7%</td><td>17.7x</td></tr>
-  <tr><td>6</td><td>Microsoft Corp</td><td>MSFT</td><td>Long</td><td>$1.30B</td><td>2.4%</td><td>+1.9%</td><td>20.4x</td></tr>
+  <tr><td>6</td><td>Microsoft Corp</td><td>MSFT</td><td>Long</td><td>$1.30B</td><td>2.4%</td><td>+1.9%</td><td>20.3x</td></tr>
   <tr><td>7</td><td>Ge Vernova Inc</td><td>GEV</td><td>Long</td><td>$1.19B</td><td>2.2%</td><td>+12.5%</td><td>28.0x</td></tr>
   <tr><td>8</td><td>Space Exploration Techn Corp – CLASS A COM STK</td><td>SPCX</td><td>Long</td><td>$1.18B</td><td>2.2%</td><td>-10.9%</td><td>48.7x</td></tr>
   <tr><td>9</td><td>Sk Hynix Inc – AMERICAN DEPOSIT</td><td>SKHY</td><td>Long</td><td>$1.13B</td><td>2.1%</td><td>-29.7%</td><td>3.0x</td></tr>
   <tr><td>10</td><td>Taiwan Semiconductor Manufac – SPONSORED ADS</td><td>TSM</td><td>Long</td><td>$1.07B</td><td>2.0%</td><td>+16.3%</td><td>15.1x</td></tr>
-  <tr><td>11</td><td>Microsoft Corp</td><td>MSFT</td><td>Long</td><td>$1.07B</td><td>2.0%</td><td>+1.9%</td><td>20.4x</td></tr>
+  <tr><td>11</td><td>Microsoft Corp</td><td>MSFT</td><td>Long</td><td>$1.07B</td><td>2.0%</td><td>+1.9%</td><td>20.3x</td></tr>
   <tr><td>12</td><td>Space Exploration Techn Corp – CLASS A COM STK</td><td>SPCX</td><td>Long</td><td>$1.06B</td><td>1.9%</td><td>-10.9%</td><td>48.7x</td></tr>
-  <tr><td>13</td><td>Broadcom Inc</td><td>AVGO</td><td>Long</td><td>$1.05B</td><td>1.9%</td><td>-9.8%</td><td>16.1x</td></tr>
+  <tr><td>13</td><td>Broadcom Inc</td><td>AVGO</td><td>Long</td><td>$1.05B</td><td>1.9%</td><td>-9.8%</td><td>16.2x</td></tr>
   <tr><td>14</td><td>Micron Technology Inc</td><td>MU</td><td>Long</td><td>$1.03B</td><td>1.9%</td><td>+126.7%</td><td>3.2x</td></tr>
   <tr><td>15</td><td>Nvidia Corporation</td><td>NVDA</td><td>Long</td><td>$925.7M</td><td>1.7%</td><td>-19.3%</td><td>9.1x</td></tr>
   <tr><td>16</td><td>Meta Platforms Inc – CL A</td><td>META</td><td>Long</td><td>$900.1M</td><td>1.7%</td><td>-4.7%</td><td>17.7x</td></tr>
   <tr><td>17</td><td>Eaton Corp Plc</td><td>ETN</td><td>Long</td><td>$836.6M</td><td>1.5%</td><td>+2.3%</td><td>19.8x</td></tr>
   <tr><td>18</td><td>Hut 8 Corp</td><td>HUT</td><td>Long</td><td>$836.5M</td><td>1.5%</td><td>+14.2%</td><td>—</td></tr>
   <tr><td>19</td><td>Lam Research Corp</td><td>LRCX</td><td>Long</td><td>$818.1M</td><td>1.5%</td><td>+12.6%</td><td>15.7x</td></tr>
-  <tr><td>20</td><td>Applied Matls Inc</td><td>AMAT</td><td>Long</td><td>$801.4M</td><td>1.5%</td><td>+25.3%</td><td>13.1x</td></tr>
+  <tr><td>20</td><td>Applied Matls Inc</td><td>AMAT</td><td>Long</td><td>$801.4M</td><td>1.5%</td><td>+25.3%</td><td>13.0x</td></tr>
 </table>
 <p><strong>Changes vs 2026-08-14 filing:</strong></p>
 <p>🆕 <strong>New:</strong> Sk Hynix Inc – AMERICAN DEPOSIT (SKHY)</p>
@@ -1709,15 +1755,15 @@
   <tr><td>2</td><td>Amazon Com Inc</td><td>AMZN</td><td>Long</td><td>$2.31B</td><td>11.5%</td><td>+10.1%</td><td>23.3x</td></tr>
   <tr><td>3</td><td>Meta Platforms Inc – CL A</td><td>META</td><td>Long</td><td>$1.63B</td><td>8.1%</td><td>-4.7%</td><td>17.7x</td></tr>
   <tr><td>4</td><td>Taiwan Semiconductor Manufac – SPONSORED ADS</td><td>TSM</td><td>Long</td><td>$1.43B</td><td>7.1%</td><td>+16.3%</td><td>15.1x</td></tr>
-  <tr><td>5</td><td>Microsoft Corp</td><td>MSFT</td><td>Long</td><td>$1.16B</td><td>5.8%</td><td>+1.9%</td><td>20.4x</td></tr>
+  <tr><td>5</td><td>Microsoft Corp</td><td>MSFT</td><td>Long</td><td>$1.16B</td><td>5.8%</td><td>+1.9%</td><td>20.3x</td></tr>
   <tr><td>6</td><td>Alphabet Inc</td><td>GOOGL</td><td>Long</td><td>$1.15B</td><td>5.7%</td><td>-12.2%</td><td>18.0x</td></tr>
   <tr><td>7</td><td>Corpay Inc – COM SHS</td><td>CPAY</td><td>Long</td><td>$835.4M</td><td>4.1%</td><td>+52.3%</td><td>14.4x</td></tr>
   <tr><td>8</td><td>Cerebras Systems Inc – COM CL A</td><td>CBRS</td><td>Long</td><td>$789.9M</td><td>3.9%</td><td>-73.1%</td><td>50.7x</td></tr>
   <tr><td>9</td><td>Lam Research Corp</td><td>LRCX</td><td>Long</td><td>$720.5M</td><td>3.6%</td><td>+12.6%</td><td>15.7x</td></tr>
   <tr><td>10</td><td>Sea Ltd – SPONSORD ADS</td><td>SE</td><td>Long</td><td>$692.0M</td><td>3.4%</td><td>-45.8%</td><td>14.5x</td></tr>
   <tr><td>11</td><td>Intel Corp</td><td>INTC</td><td>Long</td><td>$666.6M</td><td>3.3%</td><td>+55.6%</td><td>32.1x</td></tr>
-  <tr><td>12</td><td>Broadcom Inc</td><td>AVGO</td><td>Long</td><td>$616.0M</td><td>3.1%</td><td>-9.8%</td><td>16.1x</td></tr>
-  <tr><td>13</td><td>Applied Matls Inc</td><td>AMAT</td><td>Long</td><td>$614.4M</td><td>3.0%</td><td>+25.3%</td><td>13.1x</td></tr>
+  <tr><td>12</td><td>Broadcom Inc</td><td>AVGO</td><td>Long</td><td>$616.0M</td><td>3.1%</td><td>-9.8%</td><td>16.2x</td></tr>
+  <tr><td>13</td><td>Applied Matls Inc</td><td>AMAT</td><td>Long</td><td>$614.4M</td><td>3.0%</td><td>+25.3%</td><td>13.0x</td></tr>
   <tr><td>14</td><td>Ge Vernova Inc</td><td>GEV</td><td>Long</td><td>$550.6M</td><td>2.7%</td><td>+12.5%</td><td>28.0x</td></tr>
   <tr><td>15</td><td>Coupang Inc – CL A</td><td>CPNG</td><td>Long</td><td>$487.4M</td><td>2.4%</td><td>-30.8%</td><td>72.9x</td></tr>
   <tr><td>16</td><td>Mercadolibre Inc</td><td>MELI</td><td>Long</td><td>$422.8M</td><td>2.1%</td><td>-23.9%</td><td>28.9x</td></tr>
